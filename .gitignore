@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+config.json
+config.*.json
+!config.example.json
+user_data/config.json
+user_data/config.*.json
+
+# Freqtrade generated artifacts
+user_data/backtest_results/
+user_data/data/
+user_data/tradesv3*.sqlite
+user_data/*.log
+backtest_results/
+hyperopt_results/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
